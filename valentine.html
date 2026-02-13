@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine</title>
+
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pink-bg position-relative overflow-hidden">
+
+<div class="hearts"></div>
+
+<div class="container text-center d-flex flex-column justify-content-center align-items-center vh-100">
+    <h2 id="valentineText" class="mb-4 fw-bold"></h2>
+
+    <div class="position-relative w-100" style="max-width:400px; height:200px;">
+        <button id="yesBtn" class="btn btn-danger px-4 py-2 me-3" onclick="goToSuccess()">Oui 😍</button>
+        <button id="noBtn" class="btn btn-light position-absolute px-4 py-2">Non 😅</button>
+    </div>
+</div>
+
+<audio id="valentineSong" autoplay loop>
+    <source src="assets/sounds/valentine.mp3" type="audio/mpeg">
+</audio>
+
+<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
